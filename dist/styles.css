@@ -27,3 +27,19 @@
 .arcade-friends{position:absolute;z-index:2;right:15%;bottom:4%;width:48%;max-height:56%;object-fit:contain;filter:drop-shadow(0 16px 12px rgba(3,42,59,.3));animation:friends-cheer 3.2s ease-in-out infinite}.arcade-hero{right:1%;height:70%;z-index:3}.story-friends{width:130px;height:86px;object-fit:contain;vertical-align:middle;filter:drop-shadow(0 6px 5px rgba(2,45,64,.22))}.water-friends{font-size:0!important;background:url('assets/animal-friends.png') center/contain no-repeat;height:150px;opacity:.5!important}.final-team{position:relative;width:min(720px,92vw);height:250px;margin:0 auto}.final-team img:first-child{position:absolute;left:4%;bottom:0;width:72%;height:100%;object-fit:contain}.final-team img:last-child{position:absolute;right:4%;bottom:0;height:100%;filter:drop-shadow(0 12px 8px rgba(0,0,0,.25))}@keyframes friends-cheer{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
 @media(max-width:850px){.arcade-friends{width:63%;right:17%;bottom:1%;max-height:42%}.arcade-hero{height:46%;right:-5%}.final-team{height:190px}}
 @media(max-width:560px){.arcade-friends{width:82%;right:12%;bottom:2%;max-height:35%}.arcade-hero{height:39%;right:-10%}.story-friends{width:96px}.final-team{height:150px}}
+
+/* Rounded, playful interface with classroom-clear English letterforms. */
+:root{
+  --font-rounded:"Arial Rounded MT Bold","Arial Rounded MT",Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
+  --font-learning:Verdana,Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
+}
+html,body,button,input,select,textarea{
+  font-family:var(--font-rounded);
+  font-variant-ligatures:none;
+  font-feature-settings:"liga" 0,"clig" 0,"calt" 0;
+}
+.question,.choice,.script,.pair-card,.promise-option label,
+.moving-item,.falling-item,.station,.bin,.action-card p{
+  font-family:var(--font-learning);
+  letter-spacing:.01em;
+}

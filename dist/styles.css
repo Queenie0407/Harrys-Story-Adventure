@@ -30,8 +30,8 @@
 
 /* Rounded, playful interface with classroom-clear English letterforms. */
 :root{
-  --font-rounded:"Arial Rounded MT Bold","Arial Rounded MT",Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
-  --font-learning:Verdana,Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
+  --font-rounded:"Fredoka","Arial Rounded MT Bold","Arial Rounded MT",Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
+  --font-learning:"Fredoka",Verdana,Arial,"Microsoft JhengHei","Noto Sans TC",sans-serif;
 }
 html,body,button,input,select,textarea{
   font-family:var(--font-rounded);

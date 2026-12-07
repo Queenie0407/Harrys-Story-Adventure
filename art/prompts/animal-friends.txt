@@ -1,0 +1,7 @@
+Use case: stylized-concept
+Asset type: transparent group game character asset
+Primary request: Harry's six ocean-animal friends in one cohesive Roblox-inspired low-poly 3D game style
+Subject: friendly blue whale, green sea turtle, red-orange crab, white-gray seagull, black-white puffin with orange beak, cream pelican with warm yellow beak
+Style/medium: chunky toy-like low-poly 3D characters matching Harry, clean faceted geometry, large expressive eyes, bright daylight
+Composition/framing: celebratory team lineup, whale behind, turtle and birds in the middle, crab in front; every animal fully visible
+Constraints: genuinely transparent background, no Harry, no text, no logo, no watermark, no ground plane, no realistic feathers or fur, no extra animals

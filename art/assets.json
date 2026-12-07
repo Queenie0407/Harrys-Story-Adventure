@@ -19,6 +19,17 @@
       "anchor": [0.5, 1.0],
       "display_height": 260,
       "prompt": "prompts/harry.txt"
+    },
+    {
+      "id": "animal-friends",
+      "file": "../dist/assets/animal-friends.png",
+      "art_source": "host_image",
+      "route": "built-in image_gen",
+      "size": [1536, 1024],
+      "alpha": true,
+      "anchor": [0.5, 1.0],
+      "display_height": 300,
+      "prompt": "prompts/animal-friends.txt"
     }
   ]
 }

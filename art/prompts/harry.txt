@@ -1,0 +1,8 @@
+Use case: stylized-concept
+Asset type: transparent full-body game character sprite
+Primary request: Harry, a brave young mouse ocean rescuer, rendered as an original low-poly 3D game mascot
+Subject: warm gray-brown mouse with oversized round ears and pink interiors, large friendly dark eyes, small rounded muzzle, orange life vest over a teal shirt, teal shorts, tiny backpack, confident smile; one hand waving
+Style/medium: polished Roblox-inspired low-poly 3D illustration matching the tropical island game background, chunky toy-like shapes, clean silhouette
+Composition/framing: full body, front three-quarter pose, centered, all limbs visible, feet aligned, generous transparent margin, bottom-center anchor
+Lighting/mood: bright soft daylight, encouraging and adventurous
+Constraints: transparent background, no text, no logo, no watermark, no extra characters, no props touching frame, no realistic fur

@@ -1,0 +1,11 @@
+Use case: stylized-concept
+Asset type: 16:9 interactive educational game map background
+Primary request: an original low-poly 2.5D tropical island adventure map for a Grade 5 ocean-rescue game, inspired by the clarity and playful polish of modern classroom arcade games without copying any existing composition
+Scene/backdrop: bright turquoise ocean around one compact island, distant soft mountains and small islands, clear blue sky with chunky clouds
+Subject: six visually distinct landmarks connected by a looping sandy path: lighthouse story cove, conveyor cleanup pier, five-bin recycling reef, reusable-goods green market, eco academy pavilion, rainbow promise lookout
+Style/medium: polished Roblox-inspired low-poly 3D illustration, chunky toy-like geometry, soft ambient shadows, friendly proportions, vibrant educational game art
+Composition/framing: elevated three-quarter isometric camera, all six landmarks readable, safe negative space around edges for HTML interface, no characters
+Lighting/mood: sunny, adventurous, welcoming, clean ocean, optimistic
+Color palette: turquoise, ocean blue, coral orange, sunny yellow, leaf green, purple accents
+Constraints: no text, no letters, no logos, no watermark, no UI, no photorealism, no polluted water, keep paths unobstructed
+

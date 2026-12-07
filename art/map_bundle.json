@@ -1,0 +1,28 @@
+{
+  "schema": "map_bundle.v2",
+  "id": "harrys-ocean-rescue-island",
+  "logical_size": {"width": 1600, "height": 900},
+  "camera": {"mode": "fixed", "pivot": [800, 450], "zoom": 1},
+  "background": {"file": "../dist/assets/ocean-island-map.png", "art_source": "host_image"},
+  "spawn": {"id": "harry-home", "point": [800, 480], "clearance": [80, 100]},
+  "routes": [
+    {"from": "story-cove", "to": "cleanup-pier"},
+    {"from": "cleanup-pier", "to": "recycling-reef"},
+    {"from": "recycling-reef", "to": "green-market"},
+    {"from": "green-market", "to": "eco-academy"},
+    {"from": "eco-academy", "to": "promise-peak"},
+    {"from": "promise-peak", "to": "story-cove"}
+  ],
+  "landmarks": [
+    {"id": "story-cove", "level": 1, "point": [320, 315], "hotspot": [220, 150]},
+    {"id": "cleanup-pier", "level": 2, "point": [310, 650], "hotspot": [240, 180]},
+    {"id": "recycling-reef", "level": 3, "point": [800, 715], "hotspot": [260, 150]},
+    {"id": "green-market", "level": 4, "point": [1280, 610], "hotspot": [230, 170]},
+    {"id": "eco-academy", "level": 5, "point": [1290, 315], "hotspot": [240, 170]},
+    {"id": "promise-peak", "level": 6, "point": [820, 155], "hotspot": [260, 150]}
+  ],
+  "collision": [
+    {"type": "bounds", "rect": [0, 0, 1600, 900]},
+    {"type": "decorative-water", "polygon": [[0,0],[1600,0],[1600,900],[0,900]]}
+  ]
+}

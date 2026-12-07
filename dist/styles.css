@@ -43,3 +43,13 @@ html,body,button,input,select,textarea{
   font-family:var(--font-learning);
   letter-spacing:.01em;
 }
+.landmark.locked,.landmark.locked:hover,.landmark.locked:focus-visible{
+  background:#72889a;
+  color:#fff;
+  box-shadow:0 8px 0 #43596b,0 12px 20px rgba(3,42,60,.3);
+  cursor:not-allowed;
+  filter:grayscale(.2) saturate(.55);
+  transform:translate(-50%,-50%);
+  animation:landmark-pop .55s cubic-bezier(.17,.67,.25,1.4) var(--delay) both;
+}
+.landmark.locked .landmark-label{background:rgba(46,64,80,.94);color:#eef7fb}
